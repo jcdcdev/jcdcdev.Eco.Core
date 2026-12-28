@@ -19,6 +19,7 @@ Core functionality used by my Eco mods.
 ## Version Table
 | Version | Game Version | Full Version |
 |---|---|---|
+| [14.0.3](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.3) | 14.0.3 | 0.14.0.3-beta-release-1060 |
 | [14.0.2](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.2) | 14.0.2 | 0.14.0.2-beta-release-1054 |
 | [14.0.1](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.1) | 14.0.1 | 0.14.0.1-beta-release-1052 |
 | [14.0.0](https://github.com/jcdcdev/jcdcdev.Eco.Core/releases/tag/14.0.0) | 14.0 | 0.14.0-beta-release-1049 |
