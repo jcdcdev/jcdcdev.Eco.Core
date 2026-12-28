@@ -31,7 +31,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Eco.ReferenceAssemblies" Version="0.14.2-beta-release-1099"                                            />
+      <PackageReference Include="Eco.ReferenceAssemblies" Version="0.14.2.1-beta-release-1106"                                             />
     </ItemGroup>
 
 </Project>
