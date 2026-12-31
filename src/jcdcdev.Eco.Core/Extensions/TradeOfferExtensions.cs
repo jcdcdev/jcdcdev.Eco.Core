@@ -29,7 +29,8 @@ public static class TradeOfferExtensions
             {
                 if (includeOutOfStock)
                 {
-                    costs.Add(item, offer.Average(x => x.Price));
+                    var outOfStockAvgPrice = offer.Average(x => x.Price);
+                    costs.Add(item, outOfStockAvgPrice / foodItem.Calories * 1000);
                 }
 
                 continue;
